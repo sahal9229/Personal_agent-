@@ -1,3 +1,6 @@
 langchain
 langchain-groq
 python-dotenv
+chromadb
+sentence-transformers
+numpy
